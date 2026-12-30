@@ -1,5 +1,5 @@
 {
-    "version": "3.14.30833",
+    "version": "3.18.13",
     "description": "Manage fleets of local and cloud agents from one surface.",
     "homepage": "https://devin.ai/desktop",
     "license": {
@@ -9,12 +9,12 @@
     "innosetup": true,
     "architecture": {
         "64bit": {
-            "url": "https://windsurf-stable.codeiumdata.com/win32-x64-user/stable/a165b2eb0a68542b92a3c89cc68b4700e819a409/DevinUserSetup-x64-3.14.30833.exe",
-            "hash": "3120ef8c329e3dfe6cf0d7ec23c7eee11c0e7c436e4fc31ba0322387411e2c84"
+            "url": "https://windsurf-stable.codeiumdata.com/win32-x64-user/stable/ff4183aacc5a3ecc18c8e9f9a1e94136878b822a-960dfbb97cdd712c2dc19fc0635548f3/DevinUserSetup-x64-3.18.13.exe",
+            "hash": "9deb3937f2a66b247af1b6c8a241559cee3b695948872537b4b0ae8c87ff5119"
         },
         "arm64": {
-            "url": "https://windsurf-stable.codeiumdata.com/win32-arm64-user/stable/a165b2eb0a68542b92a3c89cc68b4700e819a409/DevinUserSetup-arm64-3.14.30833.exe",
-            "hash": "d3261414454c245efd8781b6cea5d5fc3a3e6752de3edd19f76392b78b494a0d"
+            "url": "https://windsurf-stable.codeiumdata.com/win32-arm64-user/stable/ff4183aacc5a3ecc18c8e9f9a1e94136878b822a-960dfbb97cdd712c2dc19fc0635548f3/DevinUserSetup-arm64-3.18.13.exe",
+            "hash": "c5269115624d5a299250a798b10264e4d217efe6873869c5b1271e11e6679282"
         }
     },
     "extract_dir": "{code_GetDestDir}",
@@ -51,7 +51,7 @@
     "persist": "data",
     "checkver": {
         "url": "https://docs.devin.ai/desktop/changelog",
-        "regex": "win32-x64-user/stable/(?<Code>[\\w]+)/DevinUserSetup-x64-(?<version>[\\d.]+)\\.exe"
+        "regex": "(?s)id=\"table-of-contents-content\"[^>]*>\\s*<li\\b[^>]*>\\s*<a\\b[^>]*>v(?<version>[\\d.]+)</a>.*?win32-x64-user/stable/(?<Code>[\\w-]+)/DevinUserSetup-x64-\\k<version>\\.exe"
     },
     "autoupdate": {
         "architecture": {
